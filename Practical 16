@@ -1,0 +1,21 @@
+Experiment : Represent knowledge using a Semantic Network and infer new facts using Forward Chaining
+
+
+
+ 
+semantic_network = {
+    "Dog" : {
+        "is an" : "Animal" ,
+        "has" : "Tail" ,
+        "can" : "Bark"
+    },
+    "Cat" : {
+            "is an" : "Animal" ,
+            "has" : "Tail" ,
+            "can" : "Meow"
+        }
+}
+
+for object,rel in semantic_network.items():
+    for rel,value in rel.items() :
+        print(object,"---->",rel,"---->",value)
