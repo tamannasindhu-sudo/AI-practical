@@ -1,0 +1,24 @@
+Experiment : Create a Legal Eligibility Checker using rule-based reasoning
+
+
+
+
+
+# write a python program for a legal elligibility checker that determines driving voting and employement using 
+# production rule
+
+
+
+age = int(input("Age : "))
+
+
+if age>=18 :
+    ch = int(input("Checker : "))
+    if ch == 1:
+        print("checker =",ch,", Able for vote")
+    if ch == 2:
+        print("checker =",ch,", Able for driving lisence")
+    if ch == 3:
+        print("checker =",ch,", Able for employement")
+else :
+    print("Not eligible for any activity")
